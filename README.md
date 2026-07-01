@@ -77,7 +77,7 @@ Dashboard: `https://YOUR-POOL-DOMAIN`
 
 - Original [Hashdash](https://github.com/dplusplus1024/hashdash) by [D++](https://github.com/dplusplus1024)
 - [256 Foundation](https://256foundation.org) — HydraPool and open-source mining infrastructure
-- [SHC](https://shc.io) — server infrastructure sponsor
+- [SHC](https://sovereignhybridcompute.com) — server infrastructure sponsor
 
 ---
 
